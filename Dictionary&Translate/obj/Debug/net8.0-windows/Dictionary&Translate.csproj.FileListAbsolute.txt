@@ -1,0 +1,16 @@
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\bin\Debug\net8.0-windows\Dictionary&Translate.exe
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\bin\Debug\net8.0-windows\Dictionary&Translate.deps.json
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\bin\Debug\net8.0-windows\Dictionary&Translate.runtimeconfig.json
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\bin\Debug\net8.0-windows\Dictionary&Translate.dll
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\bin\Debug\net8.0-windows\Dictionary&Translate.pdb
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary_Translate.Form1.resources
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.csproj.GenerateResource.cache
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.AssemblyInfoInputs.cache
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.AssemblyInfo.cs
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.csproj.CoreCompileInputs.cache
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.dll
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\refint\Dictionary&Translate.dll
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.pdb
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\Dictionary&Translate.genruntimeconfig.cache
+C:\Users\Taha\Desktop\Projects\Dictionary&Translate\Dictionary&Translate\obj\Debug\net8.0-windows\ref\Dictionary&Translate.dll
